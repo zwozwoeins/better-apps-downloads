@@ -36,13 +36,13 @@ Ohne Rad kannst du die App mit dem Simulator ausprobieren.
 
 ## Wie die App entsteht
 
-**Geplant und orchestriert mit Grok Bot. Gebaut mit Grok Build. Gefahren von mir.**
+**Geplant von mir. Umgesetzt von Grok Bot. Orchestriert von Grok Build.**
 
-Ich sage, was die App können soll. Grok Bot macht daraus Aufträge und verteilt sie, oft an mehrere Agenten gleichzeitig. Die schreiben den Code in Grok Build, Claude Code baut und prüft mit. Danach kommt das Handy an den Lenker, und unterwegs zeigt sich, ob es stimmt.
+Ich sage, was die App können soll. Den Code schreiben mehrere Agenten, oft gleichzeitig, und Claude Code baut und prüft mit. Danach kommt das Handy an den Lenker, und unterwegs zeigt sich, ob es stimmt.
 
 ## In English
 
-Better _iox300 turns an Android phone into a handlebar display for e-bikes with the Bosch Smart System. It reads live data over Bluetooth and navigates offline. When a turn comes up, a see-through map fades in over the ride data, then gets out of the way. I have ridden with it on a BDU3741 drive unit with an LED Remote. It can't switch assist modes yet. Planned and orchestrated with Grok Bot, built with Grok Build, ridden by me. Claude Code helps with building and review. The app itself is in German.
+Better _iox300 turns an Android phone into a handlebar display for e-bikes with the Bosch Smart System. It reads live data over Bluetooth and navigates offline. When a turn comes up, a see-through map fades in over the ride data, then gets out of the way. I have ridden with it on a BDU3741 drive unit with an LED Remote. It can't switch assist modes yet. Planned by me, implemented by Grok Bot, orchestrated by Grok Build. Claude Code helps with building and review, and I test it on my own bike. The app itself is in German.
 
 ---
 
