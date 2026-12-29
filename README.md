@@ -38,7 +38,7 @@ Ohne Rad kannst du die App mit dem Simulator ausprobieren.
 
 **Geplant von mir. Umgesetzt von Grok Bot. Orchestriert von Grok Build.**
 
-Ich sage, was die App können soll. Den Code schreiben mehrere Agenten, oft gleichzeitig, und Claude Code baut und prüft mit. Danach kommt das Handy an den Lenker.
+Den Code schreiben mehrere Agenten, oft gleichzeitig, und Claude Code baut und prüft mit. Danach kommt das Handy an den Lenker.
 
 ## In English
 
