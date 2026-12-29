@@ -34,13 +34,13 @@ Schreib mir an [robomopf32@gmail.com](mailto:robomopf32@gmail.com), welches Rad 
 
 Ohne Rad kannst du die App mit dem Simulator ausprobieren.
 
-## Wie die App entsteht
-
-**Geplant von mir. Umgesetzt von Grok Bot. Orchestriert von Grok Build.**
+**Mit Hilfe von xAI.**
 
 ## In English
 
-Better _iox300 turns an Android phone into a handlebar display for e-bikes with the Bosch Smart System. It reads live data over Bluetooth and navigates offline. When a turn comes up, a see-through map fades in over the ride data, then gets out of the way. I have ridden with it on a BDU3741 drive unit with an LED Remote. It can't switch assist modes yet. Planned by me, implemented by Grok Bot, orchestrated by Grok Build. The app itself is in German.
+Better _iox300 turns an Android phone into a handlebar display for e-bikes with the Bosch Smart System. It reads live data over Bluetooth and navigates offline. When a turn comes up, a see-through map fades in over the ride data, then gets out of the way. I have ridden with it on a BDU3741 drive unit with an LED Remote. It can't switch assist modes yet. The app itself is in German.
+
+**With help from xAI.**
 
 ---
 
