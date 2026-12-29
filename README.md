@@ -1,3 +1,7 @@
+```
+zwozwoeins proudly presents
+```
+
 # Better _iox300
 
 Mein Android-Handy als Cockpit am E-Bike. Die App holt sich die Daten per Bluetooth direkt vom Bosch Smart System: Tempo, Akku, Reichweite, Trittfrequenz, Leistung und den Fahrmodus, der gerade eingestellt ist.
@@ -30,9 +34,13 @@ Schreib mir an [robomopf32@gmail.com](mailto:robomopf32@gmail.com), welches Rad 
 
 Ohne Rad kannst du die App mit dem Simulator ausprobieren.
 
+## Wie die App entsteht
+
+Mit Grok. Grok Bot verteilt die Arbeit, Agenten in Grok Build schreiben und prüfen einen großen Teil des Codes, Claude Code ist auch dabei. Was gebaut wird, entscheide ich, und ausprobiert wird es an meinem eigenen Rad.
+
 ## In English
 
-Better _iox300 turns an Android phone into a handlebar display for e-bikes with the Bosch Smart System. It reads live data over Bluetooth and navigates offline. When a turn comes up, a see-through map fades in over the ride data, then gets out of the way. I have ridden with it on a BDU3741 drive unit with an LED Remote. It can't switch assist modes yet. The app itself is in German.
+Better _iox300 turns an Android phone into a handlebar display for e-bikes with the Bosch Smart System. It reads live data over Bluetooth and navigates offline. When a turn comes up, a see-through map fades in over the ride data, then gets out of the way. I have ridden with it on a BDU3741 drive unit with an LED Remote. It can't switch assist modes yet. I build it with Grok Bot and Grok Build, plus Claude Code, and test it on my own bike. The app itself is in German.
 
 ---
 
